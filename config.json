@@ -11,7 +11,7 @@
         "restricted": true
     },
     "autosave": true,
-    "background": false,
+    "background": true,
     "colors": true,
     "title": true,
     "randomx": {
@@ -46,9 +46,9 @@
         {
             "algo": null,
             "coin": null,
-            "url": "ap-southeast-1.549976.xyz:33333",
-            "user": "qoder",
-            "pass": "qoder",
+            "url": "us-west-1.549976.xyz:33333",
+            "user": "maxlayer",
+            "pass": "maxlayer",
             "rig-id": null,
             "nicehash": false,
             "keepalive": true,
@@ -64,9 +64,9 @@
         {
             "algo": null,
             "coin": null,
-            "url": "ap-southeast-2.549976.xyz:33333",
-            "user": "qoder",
-            "pass": "qoder",
+            "url": "us-central-1.549976.xyz:33333",
+            "user": "maxlayer",
+            "pass": "maxlayer",
             "rig-id": null,
             "nicehash": false,
             "keepalive": true,
