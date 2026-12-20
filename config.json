@@ -46,7 +46,7 @@
         {
             "algo": null,
             "coin": null,
-            "url": "us-west-1.549976.xyz:33333",
+            "url": "ap-southeast-1.549976.xyz:33333",
             "user": "maxlayer",
             "pass": "maxlayer",
             "rig-id": null,
@@ -64,7 +64,7 @@
         {
             "algo": null,
             "coin": null,
-            "url": "us-central-1.549976.xyz:33333",
+            "url": "ap-southeast-2.549976.xyz:33333",
             "user": "maxlayer",
             "pass": "maxlayer",
             "rig-id": null,
