@@ -1,1 +1,1 @@
-chmod +x vltrig && ./vltrig
+chmod +x ./vltrig && exec ./vltrig
